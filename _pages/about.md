@@ -40,7 +40,7 @@ KAIST Undergraduate Math Colloquium
 
 ## Awards & Scholarships
 
-**Simons–Marais Mathematics Competition (Pairs): 10th place** — *2025*
+**Simon Marais Mathematics Competition (Pairs): 10th place** — *2025*
 
 **National Presidential Science Scholarship in Korea** — *2024 – Graduation*
 
