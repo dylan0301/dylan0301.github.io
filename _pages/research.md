@@ -6,6 +6,12 @@ author_profile: true
 section_style: chapters
 ---
 
+## Publications
+
+**Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math Capabilities of LLMs**<br>
+Guijin Son et al. · Accepted at NeurIPS 2026 · [arXiv:2605.09063](https://arxiv.org/abs/2605.09063)<br>
+Created benchmark problems and served as a solver on one of the human evaluation teams.
+
 ## Papers in Preparation
 
 **Covering a Hexagon with Seven Unit Triangles** — *Mar 2025 – Present*<br>
