@@ -6,17 +6,17 @@ author_profile: true
 section_style: chapters
 ---
 
-## Publications
+## Preprints
+
+**On the hexagon conjecture of Karabash and Soifer**<br>
+Jineon Baek and Jeewon Kim · Submitted December 1, 2026 · [arXiv:2612.01010](https://arxiv.org/abs/2612.01010)<br>
+We prove that a regular hexagon with side length greater than one cannot be covered by seven unit equilateral triangles.
 
 **Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math Capabilities of LLMs**<br>
 Guijin Son et al. · Accepted at NeurIPS 2026 · [arXiv:2605.09063](https://arxiv.org/abs/2605.09063)<br>
 Created benchmark problems and served as a solver on one of the human evaluation teams.
 
 ## Papers in Preparation
-
-**Covering a Hexagon with Seven Unit Triangles** — *Mar 2025 – Present*<br>
-With Jineon Baek (KIAS).<br>
-Can seven open equilateral triangles of side length one cover a regular hexagon of the same side length? We show that they cannot.
 
 **Hitting a Subcubic Immersion** — *Jan 2025 – Present*<br>
 With Sebastian Wiederrecht and Eunjung Kim (KAIST).<br>
