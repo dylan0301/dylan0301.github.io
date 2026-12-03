@@ -13,9 +13,9 @@
             }
         }
     },
-    "runArgs": [
-        "--user",
-        "1000:1000"
+    "securityOpt": [
+        "seccomp=unconfined",
+        "apparmor=unconfined"
     ],
     "workspaceFolder": "/usr/src/app",
     "remoteUser": "vscode",
