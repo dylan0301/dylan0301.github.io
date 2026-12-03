@@ -9,7 +9,7 @@ section_style: chapters
 ## Preprints
 
 **On the hexagon conjecture of Karabash and Soifer**<br>
-[Jineon Baek](https://jcpaik.github.io/) and Jeewon Kim · Submitted December 1, 2026 · [arXiv:2612.01010](https://arxiv.org/abs/2612.01010)<br>
+With [Jineon Baek](https://jcpaik.github.io/). · Submitted Dec 2026 · [arXiv:2612.01010](https://arxiv.org/abs/2612.01010)<br>
 We prove that a regular hexagon with side length greater than one cannot be covered by seven unit equilateral triangles.
 
 **Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math Capabilities of LLMs**<br>
@@ -31,14 +31,14 @@ Original paper by Kapali P. Eswaran and [R. Endre Tarjan](https://www.cs.princet
 *SIAM Journal on Computing* 5(4), 653–665 (1976).
 
 **Analysis of Time Series using Visibility Graph** — *Mar 2023 – Dec 2023*<br>
-Together with Yongbin Cho and Junhyuk Huh (KSA of KAIST), and Nitchawee Piromchotesiri and Thanwa Ruchakhom (Kamnoetvidya Science Academy).<br>
+With Yongbin Cho and Junhyuk Huh (KSA of KAIST), and Nitchawee Piromchotesiri and Thanwa Ruchakhom (Kamnoetvidya Science Academy).<br>
 Supervisor: [Jérôme Tambour](https://mathsci.kaist.ac.kr/~tambour/) (KSA of KAIST).
 
 **On the Distribution of Inversion in values of Multiplicative Functions** — *Mar 2023 – Dec 2023*<br>
 Supervisor: Jinhee Yi (KSA of KAIST).
 
 **3D Planar Object Segmentation of Point Clouds** — *Mar 2022 – Dec 2022*<br>
-Together with Dongeon Kim (KSA of KAIST)<br>
+With Dongeon Kim (KSA of KAIST).<br>
 Supervisor: [Hyoungseok Kim](http://hyomin.deu.ac.kr/~hskim/) (Dongeui University).<br>
 Co-supervisor: Yongju Kim (KSA of KAIST).
 

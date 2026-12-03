@@ -8,7 +8,7 @@ section_style: chapters
 
 ## 2026
 
-**An Year Journey on Covering a Hexagon with Triangles: Current Proofs and Insights** — *Feb 20, 2026*<br>
+**An Year Journey on Covering a Hexagon with Triangles: Current Proofs and Insights** — *Feb 2026*<br>
 [Yonsei University DAISY Seminar](https://sites.google.com/yonsei.ac.kr/daisy)
 
 ## 2025

@@ -5,6 +5,12 @@
 \usepackage[a4paper,left=0.75in,right=0.75in,top=0.55in,bottom=0.55in]{geometry}
 \usepackage[hidelinks,pdfauthor={Jeewon Kim},pdftitle={Jeewon Kim - Curriculum Vitae}]{hyperref}
 
+% Keep the date on the first baseline while long titles wrap within the left column.
+\newcommand{\datedentry}[2]{%
+  \noindent\parbox[t]{\dimexpr\linewidth-5.5em\relax}{\raggedright #1}%
+  \hfill\makebox[4.5em][r]{\textit{#2}}\par
+}
+
 \name{Jeewon Kim}
 \address{\href{mailto:dylan0301@kaist.ac.kr}{dylan0301@kaist.ac.kr}
   \enspace\textperiodcentered\enspace
@@ -31,7 +37,7 @@ Department of Mathematics and Computer Science \textperiodcentered\ GPA: 4.21/4.
 \textit{Preprints}\nopagebreak
 
 \textbf{On the hexagon conjecture of Karabash and Soifer}\\
-\href{https://jcpaik.github.io/}{Jineon Baek} and Jeewon Kim \textperiodcentered\ Submitted December 1, 2026 \textperiodcentered\ \href{https://arxiv.org/abs/2612.01010}{arXiv:2612.01010}
+With \href{https://jcpaik.github.io/}{Jineon Baek}. \textperiodcentered\ Submitted Dec 2026 \textperiodcentered\ \href{https://arxiv.org/abs/2612.01010}{arXiv:2612.01010}
 
 \textbf{Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math\\
 Capabilities of LLMs}\\
@@ -41,7 +47,7 @@ Created benchmark problems and served as a solver on one of the human evaluation
 \textit{Papers in Preparation}\nopagebreak
 
 \textbf{Hitting a Subcubic Immersion} \hfill \textit{Jan 2025 -- Present}\\
-Together with \href{https://www.wiederrecht.com/}{Sebastian Wiederrecht} (KAIST), \href{https://ssimplexity.github.io/}{Eunjung Kim} (KAIST)\\
+With \href{https://www.wiederrecht.com/}{Sebastian Wiederrecht} and \href{https://ssimplexity.github.io/}{Eunjung Kim} (KAIST).\\
 Manuscript in preparation.
 
 \textit{High School Research Projects}\nopagebreak
@@ -51,14 +57,14 @@ Original paper by Kapali P. Eswaran and \href{https://www.cs.princeton.edu/~ret/
 \textit{SIAM Journal on Computing} 5(4), 653--665 (1976).
 
 \textbf{Analysis of Time Series using Visibility Graph} \hfill \textit{Mar 2023 -- Dec 2023}\\
-Together with Yongbin Cho and Junhyuk Huh (KSA of KAIST), and Nitchawee Piromchotesiri and Thanwa Ruchakhom (Kamnoetvidya Science Academy).\\
+With Yongbin Cho and Junhyuk Huh (KSA of KAIST), and Nitchawee Piromchotesiri and Thanwa Ruchakhom (Kamnoetvidya Science Academy).\\
 Supervisor: \href{https://mathsci.kaist.ac.kr/~tambour/}{Jérôme Tambour} (KSA of KAIST).
 
 \textbf{On the Distribution of Inversion in values of Multiplicative Functions} \hfill \textit{Mar 2023 -- Dec 2023}\\
 Supervisor: Jinhee Yi (KSA of KAIST).
 
 \textbf{3D Planar Object Segmentation of Point Clouds} \hfill \textit{Mar 2022 -- Dec 2022}\\
-Together with Dongeon Kim (KSA of KAIST)\\
+With Dongeon Kim (KSA of KAIST).\\
 Supervisor: \href{http://hyomin.deu.ac.kr/~hskim/}{Hyoungseok Kim} (Dongeui University).\\
 Co-supervisor: Yongju Kim (KSA of KAIST).
 
@@ -108,71 +114,70 @@ Singapore International Mathematical and Computational Challenge 2022
 
 \begin{rSection}{Talks}
 
-\textbf{An Year Journey on Covering a Hexagon with Triangles: Current Proofs and Insights}\\
-Yonsei University DAISY Seminar \hfill \textit{Feb 20, 2026}
+\datedentry{\textbf{An Year Journey on Covering a Hexagon with Triangles: Current Proofs and Insights}\\
+  \href{https://sites.google.com/yonsei.ac.kr/daisy}{Yonsei University DAISY Seminar}}{Feb 2026}
 
-\textbf{Nullstellensatz, Gröbner Basis, Graph Coloring} \hfill \textit{Nov 2025}\\
-Yonsei University DAISY Seminar
+\datedentry{\textbf{Nullstellensatz, Gröbner Basis, Graph Coloring}\\
+  \href{https://sites.google.com/yonsei.ac.kr/daisy}{Yonsei University DAISY Seminar}}{Nov 2025}
 
-\textbf{Log Concavity and Combinatorial Atlas} \hfill \textit{Nov 2025}\\
-KAIST Mathematical Problem Solving Group Seminar
+\datedentry{\textbf{Log Concavity and Combinatorial Atlas}\\
+  KAIST Mathematical Problem Solving Group Seminar}{Nov 2025}
 
-\textbf{Combinatorial Atlas} \hfill \textit{Sep 2025}\\
-Yonsei University DAISY Seminar
+\datedentry{\textbf{Combinatorial Atlas}\\
+  \href{https://sites.google.com/yonsei.ac.kr/daisy}{Yonsei University DAISY Seminar}}{Sep 2025}
 
-\textbf{Progress on Covering a Hexagon with Seven Unit Triangles} \hfill \textit{Aug 2025}\\
-2025 Korean Student Combinatorics Workshop
+\datedentry{\textbf{Progress on Covering a Hexagon with Seven Unit Triangles}\\
+  \href{https://kscw.combinatorics.kr/2025/schedule}{2025 Korean Student Combinatorics Workshop}}{Aug 2025}
 
-\textbf{Range of Permanent of Matrices} \hfill \textit{Jul 2025}\\
-Yonsei University DAISY Seminar
+\datedentry{\textbf{Range of Permanent of Matrices}\\
+  \href{https://sites.google.com/yonsei.ac.kr/daisy}{Yonsei University DAISY Seminar}}{Jul 2025}
 
-\textbf{Exponential Erd\H{o}s--Szekeres Theorem for Matrices} \hfill \textit{May 2025}\\
-Yonsei University DAISY Seminar
+\datedentry{\textbf{Exponential Erd\H{o}s--Szekeres Theorem for Matrices}\\
+  \href{https://sites.google.com/yonsei.ac.kr/daisy}{Yonsei University DAISY Seminar}}{May 2025}
 
-\textbf{Gröbner Basis and Buchberger's Algorithm} \hfill \textit{Oct 2024}\\
-KAIST Mathematical Problem Solving Group Seminar
+\datedentry{\textbf{Gröbner Basis and Buchberger's Algorithm}\\
+  KAIST Mathematical Problem Solving Group Seminar}{Oct 2024}
 
-\textbf{Introduction to Hat Guessing Problems} \hfill \textit{Apr 2024}\\
-KAIST Mathematical Problem Solving Group Seminar
+\datedentry{\textbf{Introduction to Hat Guessing Problems}\\
+  KAIST Mathematical Problem Solving Group Seminar}{Apr 2024}
 
 \end{rSection}
 
 \begin{rSection}{Academic Events}
 
-\textbf{\href{https://symposia.kias.re.kr/AI-Math2026/page/ai-math-act-2026}{Thematic Program on AI and Mathematics: Algebra, Combinatorics \& Topology}}\\
-KIAS \hfill \textit{Aug 2026}
+\datedentry{\textbf{\href{https://symposia.kias.re.kr/AI-Math2026/page/ai-math-act-2026}{Thematic Program on AI and Mathematics: Algebra, Combinatorics \& Topology}}, KIAS}{Aug 2026}
 
-\textbf{2026 Winter Korean Student Combinatorics Workshop}, Yeosu, Korea \hfill \textit{Feb 2026}
+\datedentry{\textbf{\href{https://kscw.combinatorics.kr/2026w/}{2026 Winter Korean Student Combinatorics Workshop}}, Yeosu, Korea}{Feb 2026}
 
-\textbf{35th KIAS Combinatorics Workshop}, Busan, Korea \hfill \textit{Dec 2025}
+\datedentry{\textbf{35th KIAS Combinatorics Workshop}, Busan, Korea}{Dec 2025}
 
-\textbf{2025 Fall Meeting, Korean Mathematical Society} \hfill \textit{Oct 2025}
+\datedentry{\textbf{2025 Fall Meeting, Korean Mathematical Society}}{Oct 2025}
 
-\textbf{KIAS--KAIST Workshop on Current Challenges in Mathematics}, KIAS \hfill \textit{Aug 2025}
+\datedentry{\textbf{KIAS--KAIST Workshop on Current Challenges in Mathematics}, KIAS}{Aug 2025}
 
-\textbf{2025 Korean Student Combinatorics Workshop} \hfill \textit{Aug 2025}
+\datedentry{\textbf{\href{https://kscw.combinatorics.kr/2025/schedule}{2025 Korean Student Combinatorics Workshop}}}{Aug 2025}
 
-\textbf{2025 Combinatorics Workshop}, IBS Discrete Mathematics Group \hfill \textit{Aug 2025}
+\datedentry{\textbf{2025 Combinatorics Workshop}, IBS Discrete Mathematics Group}{Aug 2025}
 
-\textbf{2025 Summer School on Combinatorics and Algorithms}, POSTECH \hfill \textit{Jul 2025}
+\datedentry{\textbf{2025 Summer School on Combinatorics and Algorithms}, POSTECH}{Jul 2025}
 
-\textbf{Machine Learning and Mathematics}, KIAS \hfill \textit{Jul 2025}
+\datedentry{\textbf{Machine Learning and Mathematics}, KIAS}{Jul 2025}
 
-\textbf{Symposium on Computational Geometry 2025}, Kanazawa, Japan \hfill \textit{Jun 2025}
+\datedentry{\textbf{Symposium on Computational Geometry 2025}, Kanazawa, Japan}{Jun 2025}
 
-\textbf{Discrete Analysis at Yonsei}, Yonsei University \hfill \textit{Jun 2025}
+\datedentry{\textbf{Discrete Analysis at Yonsei}, Yonsei University}{Jun 2025}
 
-\textbf{2025 Spring Meeting, Korean Mathematical Society} \hfill \textit{Apr 2025}
+\datedentry{\textbf{2025 Spring Meeting, Korean Mathematical Society}}{Apr 2025}
 
-\textbf{IBS-DIMAG Winter School on Graph Minors}, IBS Discrete Mathematics Group \hfill \textit{Feb 2025}
+\datedentry{\textbf{IBS-DIMAG Winter School on Graph Minors}, IBS Discrete Mathematics Group}{Feb 2025}
 
-\textbf{2024/25 CALOP Winter Lecture}, Pohang University of Science and Technology \hfill \textit{Jan 2025}
+\datedentry{\textbf{2024/25 CALOP Winter Lecture}, Pohang University of Science and Technology}{Jan 2025}
 
-\textbf{Workshop on Algorithm for Students}, Yonsei University \hfill \textit{Jan 2025}
+\datedentry{\textbf{Workshop on Algorithm for Students}, Yonsei University}{Jan 2025}
 
-\textbf{2024 Workshop on (Mostly) Matroids}, Institute for Basic Science (IBS) \hfill \textit{Aug 2024}
+\datedentry{\textbf{2024 Workshop on (Mostly) Matroids}, Institute for Basic Science (IBS)}{Aug 2024}
 
-\textbf{2024 Summer School on Combinatorics and Algorithms}, KAIST \hfill \textit{Jul 2024}
+\datedentry{\textbf{2024 Summer School on Combinatorics and Algorithms}, KAIST}{Jul 2024}
 
 \end{rSection}
 
