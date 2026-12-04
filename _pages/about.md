@@ -38,16 +38,8 @@ KAIST Mathematical Problem Solving Group
 **Chief Organizer** — *Aug 2024 – Dec 2025*<br>
 KAIST Undergraduate Math Colloquium
 
-## Awards and Scholarships
+## Selected Awards and Scholarship
 
 **Simon Marais Mathematics Competition (Pairs): 10th place** — *2025*
 
 **National Presidential Science Scholarship in Korea** — *2024 – Graduation*
-
-**Dean's List**, KAIST — *Spring 2024*
-
-**Minister of Science and ICT Award** — *Feb 2024*<br>
-Graduation, KSA of KAIST
-
-**Champion, Special Award** — *Nov 2022*<br>
-Singapore International Mathematical and Computational Challenge 2022
