@@ -6,12 +6,15 @@ author_profile: true
 section_style: chapters
 ---
 
-## 2026
+## Research Talks
 
 **An Year Journey on Covering a Hexagon with Triangles: Current Proofs and Insights** — *Feb 2026*<br>
 [Yonsei University DAISY Seminar](https://sites.google.com/yonsei.ac.kr/daisy)
 
-## 2025
+<strong id="talk-hexagon">Progress on Covering a Hexagon with Seven Unit Triangles</strong> — *Aug 2025*<br>
+[2025 Korean Student Combinatorics Workshop](https://kscw.combinatorics.kr/2025/schedule)
+
+## Expository Talks
 
 **Nullstellensatz, Gröbner Basis, Graph Coloring** — *Nov 2025*<br>
 [Yonsei University DAISY Seminar](https://sites.google.com/yonsei.ac.kr/daisy)
@@ -22,16 +25,11 @@ KAIST Mathematical Problem Solving Group Seminar
 **Combinatorial Atlas** — *Sep 2025*<br>
 [Yonsei University DAISY Seminar](https://sites.google.com/yonsei.ac.kr/daisy)
 
-<strong id="talk-hexagon">Progress on Covering a Hexagon with Seven Unit Triangles</strong> — *Aug 2025*<br>
-[2025 Korean Student Combinatorics Workshop](https://kscw.combinatorics.kr/2025/schedule)
-
 **Range of Permanent of Matrices** — *Jul 2025*<br>
 [Yonsei University DAISY Seminar](https://sites.google.com/yonsei.ac.kr/daisy)
 
 **Exponential Erdős–Szekeres Theorem for Matrices** — *May 2025*<br>
 [Yonsei University DAISY Seminar](https://sites.google.com/yonsei.ac.kr/daisy)
-
-## 2024
 
 **Gröbner Basis and Buchberger's Algorithm** — *Oct 2024*<br>
 KAIST Mathematical Problem Solving Group Seminar
