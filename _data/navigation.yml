@@ -7,7 +7,7 @@
 main:
   - title: "About"
     url: /
-  - title: "Publications"
+  - title: "Research"
     url: /publications/
   - title: "Talks"
     url: /talks/

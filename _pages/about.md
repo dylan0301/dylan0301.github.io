@@ -11,7 +11,7 @@ redirect_from:
 
 I am an undergraduate student at the Korea Advanced Institute of Science and Technology (KAIST), studying computer science and mathematics. 
 
-My [current research](/publications/) is on graph immersions and geometric covering problems. [Jineon Baek](https://jcpaik.github.io/) and I recently posted our [preprint on covering a regular hexagon with triangles](https://arxiv.org/abs/2612.01010) to arXiv.
+My [current research](/publications/) is on graph immersions and geometric covering problems. [Jineon Baek](https://jcpaik.github.io/) and I proved that seven unit equilateral triangles cannot cover a regular hexagon of side length greater than one, settling [a conjecture of Karabash and Soifer](https://arxiv.org/abs/2612.01010).
 
 I am completing my mandatory military service in the Republic of Korea from Feb 2026 through Nov 2027.
 
@@ -38,8 +38,8 @@ KAIST Mathematical Problem Solving Group
 **Chief Organizer** — *Aug 2024 – Dec 2025*<br>
 KAIST Undergraduate Math Colloquium
 
-## Selected Awards and Scholarship
+## Selected Honors
 
-**Simon Marais Mathematics Competition (Pairs): 10th place** — *2025*
+**[Simon Marais Mathematics Competition, East Division](https://www.simonmarais.org/east-division2.html)** — joint 10th among 448 pairs, with Dongryung Yi (2025).
 
 **National Presidential Science Scholarship in Korea** — *2024 – Graduation*

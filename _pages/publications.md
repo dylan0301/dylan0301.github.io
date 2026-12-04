@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Publications"
+title: "Research"
 permalink: /publications/
 redirect_from:
   - /research/
@@ -8,7 +8,7 @@ author_profile: true
 section_style: chapters
 ---
 
-## Preprints
+## Papers and Preprints
 
 **On the hexagon conjecture of Karabash and Soifer**<br>
 With [Jineon Baek](https://jcpaik.github.io/). · Submitted Dec 2026 · [arXiv:2612.01010](https://arxiv.org/abs/2612.01010)<br>
