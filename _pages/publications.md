@@ -1,7 +1,9 @@
 ---
 layout: archive
-title: "Research"
-permalink: /research/
+title: "Publications"
+permalink: /publications/
+redirect_from:
+  - /research/
 author_profile: true
 section_style: chapters
 ---
@@ -21,26 +23,6 @@ Created benchmark problems and served as a solver on one of the human evaluation
 **Hitting a Subcubic Immersion** — *Jan 2025 – Present*<br>
 With [Sebastian Wiederrecht](https://www.wiederrecht.com/) and [Eunjung Kim](https://ssimplexity.github.io/) (KAIST).<br>
 We study how to hit every immersion of a fixed subcubic graph in a given graph.
-
-## High School Research Projects
-
-Research and expository projects completed during high school.
-
-**Independent re-derivation of key results in “[Augmentation Problems](https://doi.org/10.1137/0205044)”** — *May 2023*<br>
-Original paper by Kapali P. Eswaran and [R. Endre Tarjan](https://www.cs.princeton.edu/~ret/).<br>
-*SIAM Journal on Computing* 5(4), 653–665 (1976).
-
-**Analysis of Time Series using Visibility Graph** — *Mar 2023 – Dec 2023*<br>
-With Yongbin Cho and Junhyuk Huh (KSA of KAIST), and Nitchawee Piromchotesiri and Thanwa Ruchakhom (Kamnoetvidya Science Academy).<br>
-Supervisor: [Jérôme Tambour](https://mathsci.kaist.ac.kr/~tambour/) (KSA of KAIST).
-
-**On the Distribution of Inversion in values of Multiplicative Functions** — *Mar 2023 – Dec 2023*<br>
-Supervisor: Jinhee Yi (KSA of KAIST).
-
-**3D Planar Object Segmentation of Point Clouds** — *Mar 2022 – Dec 2022*<br>
-With Dongeon Kim (KSA of KAIST).<br>
-Supervisor: [Hyoungseok Kim](http://hyomin.deu.ac.kr/~hskim/) (Dongeui University).<br>
-Co-supervisor: Yongju Kim (KSA of KAIST).
 
 ## AI-Assisted Contributions
 

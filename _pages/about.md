@@ -11,7 +11,7 @@ redirect_from:
 
 I am an undergraduate student at the Korea Advanced Institute of Science and Technology (KAIST), studying computer science and mathematics. 
 
-My [current research](/research/) is on graph immersions and geometric covering problems. [Jineon Baek](https://jcpaik.github.io/) and I recently posted our [preprint on covering a regular hexagon with triangles](https://arxiv.org/abs/2612.01010) to arXiv.
+My [current research](/publications/) is on graph immersions and geometric covering problems. [Jineon Baek](https://jcpaik.github.io/) and I recently posted our [preprint on covering a regular hexagon with triangles](https://arxiv.org/abs/2612.01010) to arXiv.
 
 I am completing my mandatory military service in the Republic of Korea from Feb 2026 through Nov 2027.
 
