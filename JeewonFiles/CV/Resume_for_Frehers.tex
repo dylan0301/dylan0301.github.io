@@ -1,19 +1,18 @@
-% Compile twice with pdflatex Resume_for_Frehers.tex.
+% Compile twice with XeLaTeX with Noto Serif and Open Sans installed.
 \documentclass[12pt,a4paper]{article}
-\usepackage[T1]{fontenc}
-\usepackage[default,semibold]{sourcesans}
-\usepackage[top=17mm,bottom=20mm,left=20mm,right=20mm,footskip=10mm]{geometry}
-\usepackage{xcolor}
-\usepackage{fancyhdr}
-\usepackage{hyperref}
+\usepackage[top=16mm,bottom=18.5mm,left=22mm,right=22mm,footskip=9mm]{geometry}
+\usepackage{fontspec,xcolor,fancyhdr,hyperref}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{Noto Serif}
+\setsansfont{Open Sans}[BoldFont={Open Sans Semibold},BoldItalicFont={Open Sans Semibold Italic}]
 
-\definecolor{ink}{HTML}{17202B}
-\definecolor{headingblue}{HTML}{194A85}
-\definecolor{linkblue}{HTML}{006BE0}
-\definecolor{muted}{HTML}{20252B}
-\definecolor{rulecolor}{HTML}{BBCCE4}
+\definecolor{ink}{HTML}{17222C}
+\definecolor{navy}{HTML}{173D61}
+\definecolor{linkblue}{HTML}{165DA5}
+\definecolor{meta}{HTML}{354351}
+\definecolor{hairline}{HTML}{A8B5C0}
 \hypersetup{colorlinks=true,urlcolor=linkblue,linkcolor=linkblue,
-  pdfauthor={Jeewon Kim},pdftitle={Jeewon Kim - Curriculum Vitae}}
+  pdfauthor={Jeewon Kim},pdftitle={Jeewon Kim | Curriculum Vitae}}
 \urlstyle{same}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
@@ -22,35 +21,48 @@
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyfoot[L]{\sffamily\small\color{muted}Jeewon Kim \quad\textperiodcentered\quad Curriculum vitae}
-\fancyfoot[R]{\sffamily\small\color{muted}\thepage}
+\newcommand{\footerfont}{\sffamily\fontsize{8.5}{10}\selectfont\color{meta}}
+\fancyfoot[L]{{\footerfont Jeewon Kim}}
+\fancyfoot[R]{{\footerfont Curriculum vitae\hspace{8pt}/\hspace{8pt}\thepage}}
 
 \newcommand{\cvsection}[1]{%
-  \par\addvspace{15pt}%
-  \pdfbookmark[1]{#1}{#1}%
-  {\sffamily\bfseries\fontsize{13}{16}\selectfont\color{headingblue}#1\par}%
-  \nobreak\vspace{2pt}{\color{rulecolor}\hrule height .4pt}\nobreak\vspace{5pt}%
+  \par\addvspace{16pt}\pdfbookmark[1]{#1}{#1}%
+  {\sffamily\bfseries\addfontfeatures{LetterSpace=7}\fontsize{10.1}{12.8}\selectfont
+   \color{navy}\MakeUppercase{#1}\par}%
+  \nobreak\vspace{4pt}%
 }
-% A date stays on its title's first line. The description can use the full width.
+\newcommand{\pageheading}[1]{%
+  {\fontsize{21}{25}\selectfont #1\par}\vspace{5pt}%
+  {\color{hairline}\hrule height .35pt}%
+}
+
+% Long date ranges use more space than the month/year dates on the events page.
+\newlength{\datewidth}
+\setlength{\datewidth}{95pt}
+\newlength{\entrygap}
+\setlength{\entrygap}{5.4pt}
 \newcommand{\datedentry}[2]{%
-  \noindent\parbox[t]{\dimexpr\linewidth-35mm\relax}{\raggedright\strut #1\strut}%
-  \hfill\makebox[33mm][r]{\sffamily\small\color{muted}#2}\par
+  \noindent\parbox[t]{\dimexpr\linewidth-\datewidth-6pt\relax}{\raggedright\strut #1\strut}%
+  \hfill\makebox[\datewidth][r]{\sffamily\fontsize{9.5}{12}\selectfont\color{meta}#2}\par
 }
-\newcommand{\detail}[1]{{\color{muted}#1\par}}
+\newcommand{\detail}[1]{{\fontsize{11.1}{13.4}\selectfont\color{meta}#1\par}}
 \newenvironment{cventry}
-  {\par\addvspace{7pt}\noindent\begin{minipage}[t]{\linewidth}\raggedright}
+  {\par\addvspace{\entrygap}\noindent\begin{minipage}[t]{\linewidth}\raggedright}
   {\end{minipage}\par}
 \newcommand{\eventyear}[1]{%
-  \par\addvspace{12pt}{\sffamily\bfseries\color{muted}#1\par}\nobreak
+  \par\addvspace{15pt}{\sffamily\bfseries\fontsize{10.5}{12}\selectfont #1\par}\nobreak
 }
 
 \begin{document}
-\color{ink}
-{\fontsize{34}{37}\selectfont Jeewon Kim\par}
-\vspace{5pt}
-{\sffamily\href{mailto:dylan0301@kaist.ac.kr}{dylan0301@kaist.ac.kr}%
-  \enspace\textperiodcentered\enspace
-  \href{mailto:jeewonkim05@gmail.com}{jeewonkim05@gmail.com}\par}
+\color{ink}\fontsize{12}{15}\selectfont
+
+\noindent\begin{minipage}[b]{.42\linewidth}
+  {\fontsize{32}{35}\selectfont Jeewon Kim\par}
+\end{minipage}\hfill\begin{minipage}[b]{.55\linewidth}
+  \raggedleft\sffamily\fontsize{10}{14}\selectfont
+  \href{mailto:dylan0301@kaist.ac.kr}{dylan0301@kaist.ac.kr}\\
+  \href{mailto:jeewonkim05@gmail.com}{jeewonkim05@gmail.com}
+\end{minipage}\par\vspace{9pt}{\color{navy}\hrule height .65pt}
 
 \cvsection{Education}
 
@@ -131,6 +143,7 @@
 
 \newpage
 
+\pageheading{Service, talks, and projects}
 \cvsection{Academic Service}
 
 \begin{cventry}
@@ -216,84 +229,88 @@
 
 \newpage
 
-\cvsection{Academic Events}
+\pdfbookmark[1]{Academic Events}{events}
+\pageheading{Academic Events}
+\setlength{\datewidth}{61pt}
+\setlength{\entrygap}{8.5pt}
+\vspace{9pt}{\sffamily\fontsize{9.4}{12}\selectfont\color{meta}Dates link to event websites.\par}
 
 \eventyear{2026}
 
 \begin{cventry}
-  \datedentry{\href{https://symposia.kias.re.kr/the-38th-kias-combinatorics/page/r38}{38th KIAS Combinatorics Workshop}, Busan, Korea}{Dec 2026}
+  \datedentry{38th KIAS Combinatorics Workshop, Busan, Korea}{\href{https://symposia.kias.re.kr/the-38th-kias-combinatorics/page/r38}{Dec 2026}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://symposia.kias.re.kr/AI-Math2026/page/ai-math-act-2026}{Thematic Program on AI and Mathematics: Algebra, Combinatorics \& Topology}, KIAS}{Aug 2026}
+  \datedentry{Thematic Program on AI and Mathematics: Algebra, Combinatorics \& Topology, KIAS}{\href{https://symposia.kias.re.kr/AI-Math2026/page/ai-math-act-2026}{Aug 2026}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://kscw.combinatorics.kr/2026w/}{2026 Winter Korean Student Combinatorics Workshop}, Yeosu, Korea}{Feb 2026}
+  \datedentry{2026 Winter Korean Student Combinatorics Workshop, Yeosu, Korea}{\href{https://kscw.combinatorics.kr/2026w/}{Feb 2026}}
 \end{cventry}
 
 \eventyear{2025}
 
 \begin{cventry}
-  \datedentry{\href{https://events.kias.re.kr/h/combinatorics/page-6104.html}{35th KIAS Combinatorics Workshop}, Busan, Korea}{Dec 2025}
+  \datedentry{35th KIAS Combinatorics Workshop, Busan, Korea}{\href{https://events.kias.re.kr/h/combinatorics/page-6104.html}{Dec 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://www.kms.or.kr/conference/meeting/?period=90}{2025 Fall Meeting, Korean Mathematical Society}}{Oct 2025}
+  \datedentry{2025 Fall Meeting, Korean Mathematical Society}{\href{https://www.kms.or.kr/conference/meeting/?period=90}{Oct 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://sites.google.com/view/kias-kaist-workshop/home}{KIAS--KAIST Workshop on Current Challenges in Mathematics}, KIAS}{Aug 2025}
+  \datedentry{KIAS--KAIST Workshop on Current Challenges in Mathematics, KIAS}{\href{https://sites.google.com/view/kias-kaist-workshop/home}{Aug 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://kscw.combinatorics.kr/2025/schedule}{2025 Korean Student Combinatorics Workshop}}{Aug 2025}
+  \datedentry{2025 Korean Student Combinatorics Workshop}{\href{https://kscw.combinatorics.kr/2025/schedule}{Aug 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://cw2025.combinatorics.kr/en/}{2025 Combinatorics Workshop}, IBS Discrete Mathematics Group}{Aug 2025}
+  \datedentry{2025 Combinatorics Workshop, IBS Discrete Mathematics Group}{\href{https://cw2025.combinatorics.kr/en/}{Aug 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://combialgo.dimag.kr/2025/en/}{2025 Summer School on Combinatorics and Algorithms}, POSTECH}{Jul 2025}
+  \datedentry{2025 Summer School on Combinatorics and Algorithms, POSTECH}{\href{https://combialgo.dimag.kr/2025/en/}{Jul 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://events.kias.re.kr/h/MLM2025/}{Machine Learning and Mathematics}, KIAS}{Jul 2025}
+  \datedentry{Machine Learning and Mathematics, KIAS}{\href{https://events.kias.re.kr/h/MLM2025/}{Jul 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://socg25.github.io/socg.html}{Symposium on Computational Geometry 2025}, Kanazawa, Japan}{Jun 2025}
+  \datedentry{Symposium on Computational Geometry 2025, Kanazawa, Japan}{\href{https://socg25.github.io/socg.html}{Jun 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://sites.google.com/yonsei.ac.kr/days}{Discrete Analysis at Yonsei}, Yonsei University}{Jun 2025}
+  \datedentry{Discrete Analysis at Yonsei, Yonsei University}{\href{https://sites.google.com/yonsei.ac.kr/days}{Jun 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://www.kms.or.kr/conference/2025_spring/}{2025 Spring Meeting, Korean Mathematical Society}}{Apr 2025}
+  \datedentry{2025 Spring Meeting, Korean Mathematical Society}{\href{https://www.kms.or.kr/conference/2025_spring/}{Apr 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://indico.ibs.re.kr/event/857/}{IBS-DIMAG Winter School on Graph Minors}, IBS Discrete Mathematics Group}{Feb 2025}
+  \datedentry{IBS-DIMAG Winter School on Graph Minors, IBS Discrete Mathematics Group}{\href{https://indico.ibs.re.kr/event/857/}{Feb 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://calop.postech.ac.kr/calop-postech/bbs/notice.do?article.offset=10\&articleLimit=10\&articleNo=45063\&mode=view}{2024/25 CALOP Winter Lecture}, Pohang University of Science and Technology}{Jan 2025}
+  \datedentry{2024/25 CALOP Winter Lecture, Pohang University of Science and Technology}{\href{https://calop.postech.ac.kr/calop-postech/bbs/notice.do?article.offset=10\&articleLimit=10\&articleNo=45063\&mode=view}{Jan 2025}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://sites.google.com/yonsei.ac.kr/was2025/}{Workshop on Algorithm for Students}, Yonsei University}{Jan 2025}
+  \datedentry{Workshop on Algorithm for Students, Yonsei University}{\href{https://sites.google.com/yonsei.ac.kr/was2025/}{Jan 2025}}
 \end{cventry}
 
 \eventyear{2024}
 
 \begin{cventry}
-  \datedentry{\href{https://indico.ibs.re.kr/event/652/}{2024 Workshop on (Mostly) Matroids}, Institute for Basic Science (IBS)}{Aug 2024}
+  \datedentry{2024 Workshop on (Mostly) Matroids, Institute for Basic Science (IBS)}{\href{https://indico.ibs.re.kr/event/652/}{Aug 2024}}
 \end{cventry}
 
 \begin{cventry}
-  \datedentry{\href{https://combialgo.dimag.kr/2024/en/}{2024 Summer School on Combinatorics and Algorithms}, KAIST}{Jul 2024}
+  \datedentry{2024 Summer School on Combinatorics and Algorithms, KAIST}{\href{https://combialgo.dimag.kr/2024/en/}{Jul 2024}}
 \end{cventry}
 
 \end{document}
