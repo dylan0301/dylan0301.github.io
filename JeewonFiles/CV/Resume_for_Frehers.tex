@@ -1,316 +1,84 @@
-% Compile twice with XeLaTeX with Noto Serif and Open Sans installed.
+% Compile with pdfLaTeX (twice), XeLaTeX, or Tectonic.
 \documentclass[12pt,a4paper]{article}
-\usepackage[top=16mm,bottom=18.5mm,left=22mm,right=22mm,footskip=9mm]{geometry}
-\usepackage{fontspec,xcolor,fancyhdr,hyperref}
-\defaultfontfeatures{Ligatures=TeX}
-\setmainfont{Noto Serif}
-\setsansfont{Open Sans}[BoldFont={Open Sans Semibold},BoldItalicFont={Open Sans Semibold Italic}]
-
-\definecolor{ink}{HTML}{17222C}
+\usepackage[margin=24mm,footskip=12mm]{geometry}
+\usepackage{xcolor,fancyhdr,hyperref}
 \definecolor{navy}{HTML}{173D61}
 \definecolor{linkblue}{HTML}{165DA5}
-\definecolor{meta}{HTML}{354351}
-\definecolor{hairline}{HTML}{A8B5C0}
-\hypersetup{colorlinks=true,urlcolor=linkblue,linkcolor=linkblue,
-  pdfauthor={Jeewon Kim},pdftitle={Jeewon Kim | Curriculum Vitae}}
+\hypersetup{colorlinks=true,urlcolor=linkblue,pdfauthor={Jeewon Kim},
+  pdftitle={Jeewon Kim -- Curriculum Vitae}}
 \urlstyle{same}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
 \raggedright
-
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\newcommand{\footerfont}{\sffamily\fontsize{8.5}{10}\selectfont\color{meta}}
-\fancyfoot[L]{{\footerfont Jeewon Kim}}
-\fancyfoot[R]{{\footerfont Curriculum vitae\hspace{8pt}/\hspace{8pt}\thepage}}
+\fancyfoot[L]{\small\sffamily Jeewon Kim}
+\fancyfoot[C]{\small\sffamily Last edited 5 December 2026}
+\fancyfoot[R]{\small\sffamily Curriculum vitae\quad\thepage}
 
 \newcommand{\cvsection}[1]{%
-  \par\addvspace{16pt}\pdfbookmark[1]{#1}{#1}%
-  {\sffamily\bfseries\addfontfeatures{LetterSpace=7}\fontsize{10.1}{12.8}\selectfont
-   \color{navy}\MakeUppercase{#1}\par}%
-  \nobreak\vspace{4pt}%
+  \par\addvspace{24pt}%
+  {\Large\sffamily\bfseries\color{navy}#1\par}%
+  \nobreak\vspace{4pt}{\color{navy}\hrule height .4pt}\nobreak\vspace{9pt}%
 }
-\newcommand{\pageheading}[1]{%
-  {\fontsize{21}{25}\selectfont #1\par}\vspace{5pt}%
-  {\color{hairline}\hrule height .35pt}%
-}
-
-% Long date ranges use more space than the month/year dates on the events page.
-\newlength{\datewidth}
-\setlength{\datewidth}{95pt}
-\newlength{\entrygap}
-\setlength{\entrygap}{5.4pt}
+\newcommand{\entry}[1]{\par\addvspace{11pt}\textbf{#1}\par\nobreak}
 \newcommand{\datedentry}[2]{%
-  \noindent\parbox[t]{\dimexpr\linewidth-\datewidth-6pt\relax}{\raggedright\strut #1\strut}%
-  \hfill\makebox[\datewidth][r]{\sffamily\fontsize{9.5}{12}\selectfont\color{meta}#2}\par
-}
-\newcommand{\detail}[1]{{\fontsize{11.1}{13.4}\selectfont\color{meta}#1\par}}
-\newenvironment{cventry}
-  {\par\addvspace{\entrygap}\noindent\begin{minipage}[t]{\linewidth}\raggedright}
-  {\end{minipage}\par}
-\newcommand{\eventyear}[1]{%
-  \par\addvspace{15pt}{\sffamily\bfseries\fontsize{10.5}{12}\selectfont #1\par}\nobreak
+  \par\addvspace{11pt}%
+  \parbox[t]{\dimexpr\linewidth-116pt\relax}{\raggedright\textbf{#1}}%
+  \hfill\makebox[110pt][r]{\small\sffamily #2}\par\nobreak
 }
 
 \begin{document}
-\color{ink}\fontsize{12}{15}\selectfont
-
-\noindent\begin{minipage}[b]{.42\linewidth}
-  {\fontsize{32}{35}\selectfont Jeewon Kim\par}
-\end{minipage}\hfill\begin{minipage}[b]{.55\linewidth}
-  \raggedleft\sffamily\fontsize{10}{14}\selectfont
-  \href{mailto:dylan0301@kaist.ac.kr}{dylan0301@kaist.ac.kr}\\
-  \href{mailto:jeewonkim05@gmail.com}{jeewonkim05@gmail.com}
-\end{minipage}\par\vspace{9pt}{\color{navy}\hrule height .65pt}
+{\Huge\bfseries Jeewon Kim\par}
+\vspace{6pt}
+\href{mailto:dylan0301@kaist.ac.kr}{dylan0301@kaist.ac.kr}
+\quad\textperiodcentered\quad
+\href{https://dylan0301.github.io/}{dylan0301.github.io}
 
 \cvsection{Education}
-
-\begin{cventry}
-  \datedentry{\textbf{Korea Advanced Institute of Science and Technology (KAIST)}}{Mar 2024 -- Present}
-  \detail{School of Computing, Department of Mathematical Sciences}
-  \detail{\textit{Mandatory military service in the Republic of Korea: Feb 2026 -- Nov 2027.}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{Korea Science Academy of KAIST (KSA of KAIST)}}{Mar 2021 -- Feb 2024}
-  \detail{Department of Mathematics and Computer Science \textperiodcentered\ GPA: 4.21/4.3}
-\end{cventry}
+\datedentry{Korea Advanced Institute of Science and Technology (KAIST)}{Mar 2024 -- present}
+Undergraduate in computer science and mathematics.\par
+Mandatory military service, Republic of Korea (Feb 2026 -- Nov 2027).
+\datedentry{Korea Science Academy of KAIST}{Mar 2021 -- Feb 2024}
 
 \cvsection{Papers and Preprints}
+\entry{On the hexagon conjecture of Karabash and Soifer}
+With Jineon Baek. Submitted Dec 2026.
+\href{https://arxiv.org/abs/2612.01010}{arXiv:2612.01010}\par
+We proved that seven unit equilateral triangles cannot cover a regular hexagon of side length greater than one, settling the conjecture of Karabash and Soifer.
 
-\begin{cventry}
-  \textbf{On the hexagon conjecture of Karabash and Soifer}\par
-  \detail{With \href{https://jcpaik.github.io/}{Jineon Baek}. \textperiodcentered\ Submitted Dec 2026 \textperiodcentered\ \href{https://arxiv.org/abs/2612.01010}{arXiv:2612.01010}}
-\end{cventry}
+\entry{Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math Capabilities of LLMs}
+Guijin Son et al. Accepted at NeurIPS 2026.
+\href{https://arxiv.org/abs/2605.09063}{arXiv:2605.09063}\par
+I wrote benchmark problems and served as a solver in the human evaluation.
 
-\begin{cventry}
-  \textbf{Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math Capabilities of LLMs}\par
-  \detail{\href{https://guijinson.github.io/}{Guijin Son} et al. \textperiodcentered\ Accepted at NeurIPS 2026 \textperiodcentered\ \href{https://arxiv.org/abs/2605.09063}{arXiv:2605.09063}}
-  \detail{Created benchmark problems and served as a solver on one of the human evaluation teams.}
-\end{cventry}
+\cvsection{Research Experience and Work in Progress}
+\datedentry{Hitting a Subcubic Immersion}{Jan 2025 -- present}
+Manuscript in preparation with Sebastian Wiederrecht and Eunjung Kim.\par
+We study how to hit every immersion of a fixed subcubic graph in a given graph.
 
-\cvsection{Papers in Preparation}
-
-\begin{cventry}
-  \datedentry{\textbf{Hitting a Subcubic Immersion}}{Jan 2025 -- Present}
-  \detail{With \href{https://www.wiederrecht.com/}{Sebastian Wiederrecht} and \href{https://ssimplexity.github.io/}{Eunjung Kim} (KAIST).}
-  \detail{Manuscript in preparation.}
-\end{cventry}
-
-\cvsection{Research Internship}
-
-\begin{cventry}
-  \datedentry{\textbf{Research Intern, Yonsei University}}{Mar 2025 -- Feb 2026}
-  \detail{Advisor: \href{https://sites.google.com/site/joonkyungleemaths/}{Joonkyung Lee} (KIAS)}
-\end{cventry}
-
-\cvsection{Research Talks}
-
-\begin{cventry}
-  \datedentry{\textbf{An Year Journey on Covering a Hexagon with Triangles: Current Proofs and Insights}}{Feb 2026}
-  \detail{\href{https://sites.google.com/yonsei.ac.kr/daisy}{Yonsei University DAISY Seminar}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{Progress on Covering a Hexagon with Seven Unit Triangles}}{Aug 2025}
-  \detail{\href{https://kscw.combinatorics.kr/2025/schedule}{2025 Korean Student Combinatorics Workshop}}
-\end{cventry}
-
-\cvsection{Awards and Scholarships}
-
-\begin{cventry}
-  \datedentry{Simon Marais Mathematics Competition (Pairs): 10th place}{2025}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{National Presidential Science Scholarship in Korea}{2024 -- Graduation}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{Dean's List, KAIST}{Spring 2024}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{Minister of Science and ICT Award}{Feb 2024}
-  \detail{Graduation, KSA of KAIST}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{Champion, Special Award}{Nov 2022}
-  \detail{Singapore International Mathematical and Computational Challenge 2022}
-\end{cventry}
+\datedentry{Research Intern, Yonsei University}{Mar 2025 -- Feb 2026}
+Advisor: Joonkyung Lee (KIAS).
 
 \newpage
+\cvsection{Selected Talks}
+\datedentry{An Year Journey on Covering a Hexagon with Triangles: Current Proofs and Insights}{Feb 2026}
+\href{https://sites.google.com/yonsei.ac.kr/daisy}{Yonsei University DAISY Seminar}
 
-\pageheading{Service, talks, and projects}
+\datedentry{Progress on Covering a Hexagon with Seven Unit Triangles}{Aug 2025}
+\href{https://kscw.combinatorics.kr/2025/schedule}{Korean Student Combinatorics Workshop}
+
+\cvsection{Honors and Scholarships}
+\datedentry{Simon Marais Mathematics Competition}{2025}
+Joint 10th among 448 pairs in the East Division, with Dongryung Yi.
+
+\datedentry{National Presidential Science Scholarship in Korea}{2024 -- graduation}
+
 \cvsection{Academic Service}
+\datedentry{Chief Organizer}{Aug 2024 -- Dec 2025}
+KAIST Undergraduate Math Colloquium
 
-\begin{cventry}
-  \datedentry{\textbf{Vice President}}{Jan 2025 -- Dec 2025}
-  \detail{KAIST Mathematical Problem Solving Group}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{Chief Organizer}}{Aug 2024 -- Dec 2025}
-  \detail{KAIST Undergraduate Math Colloquium}
-\end{cventry}
-
-\cvsection{Expository Talks}
-
-\begin{cventry}
-  \datedentry{\textbf{Nullstellensatz, Gröbner Basis, Graph Coloring}}{Nov 2025}
-  \detail{\href{https://sites.google.com/yonsei.ac.kr/daisy}{Yonsei University DAISY Seminar}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{Log Concavity and Combinatorial Atlas}}{Nov 2025}
-  \detail{KAIST Mathematical Problem Solving Group Seminar}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{Combinatorial Atlas}}{Sep 2025}
-  \detail{\href{https://sites.google.com/yonsei.ac.kr/daisy}{Yonsei University DAISY Seminar}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{Range of Permanent of Matrices}}{Jul 2025}
-  \detail{\href{https://sites.google.com/yonsei.ac.kr/daisy}{Yonsei University DAISY Seminar}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{Exponential Erd\H{o}s--Szekeres Theorem for Matrices}}{May 2025}
-  \detail{\href{https://sites.google.com/yonsei.ac.kr/daisy}{Yonsei University DAISY Seminar}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{Gröbner Basis and Buchberger's Algorithm}}{Oct 2024}
-  \detail{KAIST Mathematical Problem Solving Group Seminar}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{Introduction to Hat Guessing Problems}}{Apr 2024}
-  \detail{KAIST Mathematical Problem Solving Group Seminar}
-\end{cventry}
-
-\cvsection{AI-Assisted Contributions}
-
-\begin{cventry}
-  \textbf{Fixed-field Bounds for Matroid Correlation}\par
-  \detail{A small contribution on fixed-field matroid correlation bounds, developed with AI assistance.}
-  \detail{\href{https://github.com/dylan0301/Punctured-projective-block-affine-fibre-matroids}{Repository}}
-\end{cventry}
-
-\cvsection{High School Research Projects}
-
-\begin{cventry}
-  \datedentry{\textbf{Independent re-derivation of key results in ``\href{https://doi.org/10.1137/0205044}{Augmentation Problems}''}}{May 2023}
-  \detail{Original paper by Kapali P. Eswaran and \href{https://www.cs.princeton.edu/~ret/}{R. Endre Tarjan}.}
-  \detail{\textit{SIAM Journal on Computing} 5(4), 653--665 (1976).}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{Analysis of Time Series using Visibility Graph}}{Mar 2023 -- Dec 2023}
-  \detail{With Yongbin Cho and Junhyuk Huh (KSA of KAIST), and Nitchawee Piromchotesiri and Thanwa Ruchakhom (Kamnoetvidya Science Academy).}
-  \detail{Supervisor: \href{https://mathsci.kaist.ac.kr/~tambour/}{Jérôme Tambour} (KSA of KAIST).}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{On the Distribution of Inversion in values of Multiplicative Functions}}{Mar 2023 -- Dec 2023}
-  \detail{Supervisor: Jinhee Yi (KSA of KAIST).}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{\textbf{3D Planar Object Segmentation of Point Clouds}}{Mar 2022 -- Dec 2022}
-  \detail{With Dongeon Kim (KSA of KAIST).}
-  \detail{Supervisor: \href{http://hyomin.deu.ac.kr/~hskim/}{Hyoungseok Kim} (Dongeui University).}
-  \detail{Co-supervisor: Yongju Kim (KSA of KAIST).}
-\end{cventry}
-
-\newpage
-
-\pdfbookmark[1]{Academic Events}{events}
-\pageheading{Academic Events}
-\setlength{\datewidth}{61pt}
-\setlength{\entrygap}{8.5pt}
-\vspace{9pt}{\sffamily\fontsize{9.4}{12}\selectfont\color{meta}Dates link to event websites.\par}
-
-\eventyear{2026}
-
-\begin{cventry}
-  \datedentry{38th KIAS Combinatorics Workshop, Busan, Korea}{\href{https://symposia.kias.re.kr/the-38th-kias-combinatorics/page/r38}{Dec 2026}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{Thematic Program on AI and Mathematics: Algebra, Combinatorics \& Topology, KIAS}{\href{https://symposia.kias.re.kr/AI-Math2026/page/ai-math-act-2026}{Aug 2026}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{2026 Winter Korean Student Combinatorics Workshop, Yeosu, Korea}{\href{https://kscw.combinatorics.kr/2026w/}{Feb 2026}}
-\end{cventry}
-
-\eventyear{2025}
-
-\begin{cventry}
-  \datedentry{35th KIAS Combinatorics Workshop, Busan, Korea}{\href{https://events.kias.re.kr/h/combinatorics/page-6104.html}{Dec 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{2025 Fall Meeting, Korean Mathematical Society}{\href{https://www.kms.or.kr/conference/meeting/?period=90}{Oct 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{KIAS--KAIST Workshop on Current Challenges in Mathematics, KIAS}{\href{https://sites.google.com/view/kias-kaist-workshop/home}{Aug 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{2025 Korean Student Combinatorics Workshop}{\href{https://kscw.combinatorics.kr/2025/schedule}{Aug 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{2025 Combinatorics Workshop, IBS Discrete Mathematics Group}{\href{https://cw2025.combinatorics.kr/en/}{Aug 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{2025 Summer School on Combinatorics and Algorithms, POSTECH}{\href{https://combialgo.dimag.kr/2025/en/}{Jul 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{Machine Learning and Mathematics, KIAS}{\href{https://events.kias.re.kr/h/MLM2025/}{Jul 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{Symposium on Computational Geometry 2025, Kanazawa, Japan}{\href{https://socg25.github.io/socg.html}{Jun 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{Discrete Analysis at Yonsei, Yonsei University}{\href{https://sites.google.com/yonsei.ac.kr/days}{Jun 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{2025 Spring Meeting, Korean Mathematical Society}{\href{https://www.kms.or.kr/conference/2025_spring/}{Apr 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{IBS-DIMAG Winter School on Graph Minors, IBS Discrete Mathematics Group}{\href{https://indico.ibs.re.kr/event/857/}{Feb 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{2024/25 CALOP Winter Lecture, Pohang University of Science and Technology}{\href{https://calop.postech.ac.kr/calop-postech/bbs/notice.do?article.offset=10\&articleLimit=10\&articleNo=45063\&mode=view}{Jan 2025}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{Workshop on Algorithm for Students, Yonsei University}{\href{https://sites.google.com/yonsei.ac.kr/was2025/}{Jan 2025}}
-\end{cventry}
-
-\eventyear{2024}
-
-\begin{cventry}
-  \datedentry{2024 Workshop on (Mostly) Matroids, Institute for Basic Science (IBS)}{\href{https://indico.ibs.re.kr/event/652/}{Aug 2024}}
-\end{cventry}
-
-\begin{cventry}
-  \datedentry{2024 Summer School on Combinatorics and Algorithms, KAIST}{\href{https://combialgo.dimag.kr/2024/en/}{Jul 2024}}
-\end{cventry}
+\datedentry{Vice President}{Jan 2025 -- Dec 2025}
+KAIST Mathematical Problem Solving Group
 
 \end{document}
