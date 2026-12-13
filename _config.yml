@@ -37,7 +37,7 @@ author:
   googlescholar    :
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            :
+  orcid            : "https://orcid.org/0009-0009-6448-2102"
   semantic         : # URL
   ssrn             : # URL
   pubmed           :
@@ -65,7 +65,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "jeewon-kim-math"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
