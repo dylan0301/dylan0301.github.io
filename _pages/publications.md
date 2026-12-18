@@ -1,6 +1,8 @@
 ---
 layout: archive
 title: "Research"
+seo_title: "Mathematical Research and Publications | Jeewon Kim"
+description: "Explore Jeewon Kim’s research in combinatorics, including graph immersions and a proof of the hexagon conjecture of Karabash and Soifer with Jineon Baek."
 permalink: /publications/
 redirect_from:
   - /research/

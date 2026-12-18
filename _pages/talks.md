@@ -1,6 +1,8 @@
 ---
 layout: archive
 title: "Talks"
+seo_title: "Mathematics Talks and Seminars | Jeewon Kim"
+description: "Jeewon Kim’s research and expository talks on geometric covering problems, graph coloring, and combinatorics at KAIST, Yonsei University, and workshops."
 permalink: /talks/
 author_profile: true
 section_style: chapters

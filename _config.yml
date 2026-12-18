@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Jeewon Kim"
 title_separator          : "-"
 name                     : &name "Jeewon Kim"
-description              : &description "Jeewon Kim's academic website"
+description              : &description "Mathematics research, publications, and talks by Jeewon Kim, a KAIST undergraduate studying combinatorics, graph theory, and discrete geometry."
 url                      : "https://dylan0301.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "dylan0301/dylan0301.github.io"
@@ -149,7 +149,8 @@ og_description           :  # Social media default site image description
 social:
   type                   : Person
   name                   : "Jeewon Kim"
-  links: # An array of links to social media profiles
+  interests              : [Combinatorics, Graph theory, Discrete geometry]
+  links                  : [] # Additional profiles beyond ORCID, GitHub, and LinkedIn
 
 
 # Analytics

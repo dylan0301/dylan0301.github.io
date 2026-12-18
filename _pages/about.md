@@ -1,6 +1,8 @@
 ---
 layout: archive
-title: "About Me"
+title: "Jeewon Kim"
+seo_title: "Jeewon Kim | Mathematics at KAIST"
+description: "Jeewon Kim is an undergraduate at KAIST studying mathematics and computer science, with research interests in graph theory and discrete geometry."
 permalink: /
 author_profile: true
 section_style: chapters
@@ -9,9 +11,11 @@ redirect_from:
   - /about.html
 ---
 
-I am an undergraduate student at the Korea Advanced Institute of Science and Technology (KAIST), studying computer science and mathematics. 
+I am Jeewon Kim, an undergraduate student studying mathematics and computer science at the Korea Advanced Institute of Science and Technology (KAIST).
 
-My [current research](/publications/) is on graph immersions and geometric covering problems. [Jineon Baek](https://jcpaik.github.io/) and I proved that seven unit equilateral triangles cannot cover a regular hexagon of side length greater than one, settling [a conjecture of Karabash and Soifer](https://arxiv.org/abs/2612.01010).
+My research interests lie in combinatorics, particularly graph theory and discrete geometry. I currently work on [graph immersions and geometric covering problems](/publications/).
+
+[Jineon Baek](https://jcpaik.github.io/) and I proved that seven unit equilateral triangles cannot cover a regular hexagon of side length greater than one, settling [a conjecture of Karabash and Soifer](https://arxiv.org/abs/2612.01010).
 
 I am completing my mandatory military service in the Republic of Korea from Feb 2026 through Nov 2027.
 
